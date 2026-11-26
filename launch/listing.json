@@ -1,0 +1,16 @@
+{
+  "avoid": ["Alight Motion", "Alight", "alightmotion", "alightcreative"],
+  "app_store": {
+    "name": "Cineon: Video Editor",
+    "subtitle": "Ad-free. Stable. No watermark.",
+    "promotional_text": "Multi-layer timeline, 160+ effects, keyframe animation, MP4 export up to 4K. Ad-free on the free tier. No watermark on MP4.",
+    "description": "Cineon is a mobile video editor built for the people who edit on their phone and get interrupted by ads.\n\nNo ads on the free tier. No watermark on MP4 exports. No crashes when you add effects.\n\nWhat you can do:\n- Multi-layer timeline: video, photo, text, audio, effects\n- Split, trim and reorder clips\n- 160+ transition and effect slots, core set free\n- Keyframe animation with easing curves\n- Text layers with custom fonts\n- Audio: import, volume, fade, pan, filters\n- Export MP4, GIF, PNG sequence, up to 4K on supported devices\n\nFree tier: all core editing, no ads, no watermark on MP4.\nPro: $4.99/mo. No watermark on any format. Premium effects library.\n\nBuilt for stability first. Your project is safe when you close the app.",
+    "keywords": "clip,timeline,effects,keyframe,animation,mp4,export,transitions",
+    "whats_new": "Multi-layer timeline. Split, trim, reorder clips."
+  },
+  "google_play": {
+    "title": "Cineon: Video Editor",
+    "short_description": "Mobile video editor. No ads, no crashes, no watermark on MP4.",
+    "full_description": "Cineon is a mobile video editor built for the people who edit on their phone and get interrupted by ads.\n\nNo ads on the free tier. No watermark on MP4 exports. No crashes when you add effects.\n\nWhat you can do:\n- Multi-layer timeline: video, photo, text, audio, effects\n- Split, trim and reorder clips\n- 160+ transition and effect slots, core set free\n- Keyframe animation with easing curves\n- Text layers with custom fonts\n- Audio: import, volume, fade, pan, filters\n- Export MP4, GIF, PNG sequence, up to 4K on supported devices\n\nFree tier: all core editing, no ads, no watermark on MP4.\nPro: $4.99/mo. No watermark on any format. Premium effects library.\n\nBuilt for stability first. Your project is safe when you close the app."
+  }
+}

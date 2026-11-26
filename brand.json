@@ -1,0 +1,17 @@
+{
+  "name": "Cineon",
+  "avoid": ["Alight Motion", "Alight", "alightmotion", "alightcreative"],
+  "domains": ["alightmotion.com", "alightcreative.com"],
+  "colors": ["#0d0f12", "#2563eb"],
+  "new_tokens": {
+    "bg": "#0a1210",
+    "surface": "#12201d",
+    "surface-raised": "#1a2f2a",
+    "border": "#2a4a42",
+    "border-input": "#5b8a80",
+    "text": "#e0f2ee",
+    "text-muted": "#7fb8a8",
+    "accent": "#14b8a6",
+    "on-accent": "#ffffff"
+  }
+}

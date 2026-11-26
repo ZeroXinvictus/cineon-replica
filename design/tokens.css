@@ -1,0 +1,47 @@
+/* replica/design/tokens.css - generated from tokens.json
+   Components use the CSS vars / Tailwind tokens, never raw hex. */
+:root {
+  /* colour roles (dark editor chrome) */
+  --c-bg: #0d0f12;
+  --c-surface: #171a1f;
+  --c-surface-raised: #1f242b;
+  --c-border: #2a3038;
+  --c-border-input: #5b6470;
+  --c-text: #e8eaed;
+  --c-text-muted: #9aa3ad;
+  --c-accent: #2563eb;
+  --c-on-accent: #ffffff;
+  --c-danger: #f0566a;
+  --c-success: #34c759;
+  --c-warning: #f5b544;
+  --c-playhead: #ffd60a;
+  --c-clip-video: #3b82f6;
+  --c-clip-audio: #34c759;
+  --c-clip-text: #f5b544;
+  --c-clip-effect: #a855f7;
+
+  /* type scale */
+  --t-xs-size: 11px;  --t-xs-line: 14px;  --t-xs-weight: 500;
+  --t-sm-size: 13px;  --t-sm-line: 18px;  --t-sm-weight: 400;
+  --t-base-size: 15px;--t-base-line: 22px;--t-base-weight: 400;
+  --t-lg-size: 18px;  --t-lg-line: 26px;  --t-lg-weight: 600;
+  --t-xl-size: 24px;  --t-xl-line: 30px;  --t-xl-weight: 700;
+
+  /* spacing (base 4, common step 8) */
+  --sp-0: 0; --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 20px; --sp-6: 24px; --sp-7: 32px; --sp-8: 48px;
+
+  /* radius */
+  --r-sm: 4px; --r-md: 8px; --r-lg: 12px; --r-pill: 999px;
+
+  /* shadow */
+  --sh-card: 0 1px 3px rgba(0,0,0,.45);
+  --sh-pop: 0 12px 32px rgba(0,0,0,.55);
+
+  /* motion */
+  --m-fast: 120ms; --m-base: 200ms;
+  --m-ease: cubic-bezier(.2,.8,.2,1);
+
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}

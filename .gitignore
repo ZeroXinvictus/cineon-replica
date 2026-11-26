@@ -1,0 +1,5 @@
+node_modules/
+*.hbc
+# planning folder keeps its screenshots (refs + clone + diffs) but drops the
+# playwright install used only to render the landing
+landing/node_modules/

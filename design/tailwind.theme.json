@@ -1,0 +1,35 @@
+// replica/design/tailwind.theme.json
+// Merge into your Expo/Tailwind config so components use bg-surface text-muted,
+// never raw hex. (Expo uses tailwindcss + nativewind for RN; same token names.)
+{
+  "colors": {
+    "bg": "var(--c-bg)",
+    "surface": "var(--c-surface)",
+    "surface-raised": "var(--c-surface-raised)",
+    "border": "var(--c-border)",
+    "border-input": "var(--c-border-input)",
+    "text": "var(--c-text)",
+    "muted": "var(--c-text-muted)",
+    "accent": "var(--c-accent)",
+    "on-accent": "var(--c-on-accent)",
+    "danger": "var(--c-danger)",
+    "success": "var(--c-success)",
+    "warning": "var(--c-warning)",
+    "playhead": "var(--c-playhead)",
+    "clip": {
+      "video": "var(--c-clip-video)",
+      "audio": "var(--c-clip-audio)",
+      "text": "var(--c-clip-text)",
+      "effect": "var(--c-clip-effect)"
+    }
+  },
+  "borderRadius": {
+    "sm": "var(--r-sm)", "md": "var(--r-md)", "lg": "var(--r-lg)", "pill": "var(--r-pill)"
+  },
+  "spacing": {
+    "1": "var(--sp-1)", "2": "var(--sp-2)", "3": "var(--sp-3)", "4": "var(--sp-4)",
+    "5": "var(--sp-5)", "6": "var(--sp-6)", "7": "var(--sp-7)", "8": "var(--sp-8)"
+  },
+  "boxShadow": { "card": "var(--sh-card)", "pop": "var(--sh-pop)" },
+  "fontFamily": { "sans": ["var(--font-sans)"], "mono": ["var(--font-mono)"] }
+}

@@ -1,0 +1,27 @@
+feature,area,priority,original,clone,notes
+Import media from gallery/camera/video/audio,onboarding,must,yes,yes,F01 entry point
+Create new project with resolution/fps/duration,onboarding,must,yes,yes,S02
+Multi-layer timeline (video/photo/text/audio/effect),timeline,must,yes,yes,F02 core
+Split and trim clips on timeline,timeline,must,yes,yes,F02; trim vs clip-split ambiguous
+Reorder layers and clips,timeline,must,yes,yes,F02
+Preview canvas with transform (scale/rotate/position/opacity),canvas,must,yes,yes,S03
+Add a transition between two clips,transitions,must,yes,yes,"F03; core set, not all 160"
+Import music/audio into timeline,audio,must,yes,yes,F04
+Audio volume + fade in/out + pan,audio,must,yes,yes,S06
+Add text layer with font/size/color/style,text,must,yes,yes,S07
+Export to MP4,export,must,yes,yes,S11; core format
+Open/resume existing project,projects,must,yes,yes,S01
+Timeline zoom (pinch) and scrub,UX,should,yes,yes,S04
+Effect browser (adjustable params),effects,should,yes,yes,S08; core subset only
+Speed control (slow/fast) on clips,video,should,yes,yes,S09
+Blend modes and masks,compositing,should,yes,yes,S09
+Keyframe animation with easing curves,animation,should,yes,yes,S10
+Export to GIF / PNG sequence / still,export,could,yes,yes,S11
+Share to social platforms (IG/FB/YT),share,could,yes,yes,S12
+Project packages (share a project to others),sharing,could,yes,yes,S12
+Custom vector shapes and freehand drawing,tools,could,yes,yes,drawing tools
+Camera pan/zoom/focus-blur/fog objects,tools,could,yes,yes,camera objects
+Premium effects library (160+ owned blocks),content,skip,no,skip,licensed content the app owns - not rebuildable
+AI video stabilization and AI roto,intelligence,skip,no,skip,their trained models
+Account network / cloud sync / shared projects,network,skip,no,skip,their users and data
+Ads and Pro subscription billing,commerce,skip,no,skip,their commerce - clone ships ad-free
